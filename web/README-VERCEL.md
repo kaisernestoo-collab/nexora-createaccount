@@ -1,0 +1,1 @@
+Set Vercel Root Directory to `web`. Add DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME, RESEND_API_KEY, and MAIL_FROM as Environment Variables, then redeploy. Import `database/schema-email.sql` into the same MySQL database first.
